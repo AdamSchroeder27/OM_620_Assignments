@@ -1,9 +1,3 @@
----
-layout: default
-title: OM 620 Assignments 1 and 2
-permalink: /om620/
----
-
 # OM 620 Assignments 1 and 2 — Safety Stock Calculation
 
 ## Project Overview
@@ -157,7 +151,7 @@ I also gained a better understanding of how Python could be used in an actual in
 - [Databricks — How a Fresh Approach to Safety Stock Analysis Can Optimize Inventory](https://www.databricks.com/blog/2020/04/22/how-a-fresh-approach-to-safety-stock-analysis-can-optimize-inventory.html)
 - OpenAI. (2026). ChatGPT. Used to assist with proof reading the markdown layout.
 
----
+
 
 [**View the GitHub Repository**](https://github.com/AdamSchroeder27/OM_620_Assignments)
 
